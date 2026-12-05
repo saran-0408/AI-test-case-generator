@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+uploads/*
+generated_tests/*
+reports/*
+!*/.gitkeep
